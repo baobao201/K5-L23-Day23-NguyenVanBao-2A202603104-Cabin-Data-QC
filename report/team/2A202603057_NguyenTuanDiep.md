@@ -21,20 +21,20 @@ Kết quả chạy kiểm thử thực tế:
 
 ### 2. Xác nhận 10 cờ trên `lo/CAB-B01`
 
-Tôi chạy `src/xem.py` mở xem từng ảnh/frame, đối chiếu lại `face_points.csv`, `frames.csv`, `instances_default.json`, `pose_points.csv` và `so_do_ghe.json`, rồi lưu toàn bộ vào [ket-qua/_nhap_issue_diep.csv](../../ket-qua/_nhap_issue_diep.csv). Nhóm cờ gồm 6 cờ DMS Bài 3 và 4 cờ OMS mức `cao` còn lại Bảo chuyển sang (ghép với 5 cờ OMS mức `cao` của Bảo là đủ 9/9 cờ OMS mức `cao` của lô). Cả 10 ca sau khi mở ảnh đều là `loi_that`:
+Tôi chạy `src/xem.py` mở xem từng ảnh/frame, đối chiếu lại `face_points.csv`, `frames.csv`, `instances_default.json`, `pose_points.csv` và `so_do_ghe.json`, rồi đưa 10 ca đã xác nhận vào danh sách chung [ket-qua/issue_list.csv](../../ket-qua/issue_list.csv) (`I-012` → `I-015` và `I-024` → `I-029`). Nhóm cờ gồm 6 cờ DMS Bài 3 và 4 cờ OMS mức `cao` còn lại Bảo chuyển sang (ghép với 5 cờ OMS mức `cao` của Bảo là đủ 9/9 cờ OMS mức `cao` của lô). Cả 10 ca sau khi mở ảnh đều là `loi_that`:
 
 | Mã | Đối tượng & vị trí | Quy tắc | Quan sát chính & ảnh cắt |
 | --- | --- | --- | --- |
-| D-01 | `cab_1002` · 30-60 | `dao_trai_phai` | Frame 45 đảo hẳn hai bên mắt và lông mày: `mean_x` mắt trái 703,1 > mắt phải 592,9 ([ảnh](../../ket-qua/issue/bai3_diep_cab_1002_f45.png)) |
-| D-02 | `cab_1005` · 200-209 | `trung_point_id` | Cả 10 frame đều lặp `point_id=20` hai lần trong `F1` và thiếu điểm `21` ([ảnh](../../ket-qua/issue/bai3_diep_cab_1005_f205.png)) |
-| D-03 | `cab_1006` · 20-80 | `thieu_skeleton` | Lông mày phải nhìn rõ trên ảnh nhưng vắng đủ 5 điểm 5–9 suốt 61 frame ([ảnh](../../ket-qua/issue/bai3_diep_cab_1006_f50.png)) |
-| D-04 | `cab_1006` · 220-230 | `occ_va_out` | Điểm 27 (`matphai`) đánh cả `occluded=1` lẫn `outside=1` dù mắt phải thấy rõ trong khung ([ảnh](../../ket-qua/issue/bai3_diep_cab_1006_f225.png)) |
-| D-05 | `cab_1001` · 180-180 | `nhay_diem` | 12 điểm `moingoai` nhảy lệch lên phải khỏi miệng 18,1% bề rộng mặt trong đúng 1 frame ([ảnh](../../ket-qua/issue/bai3_diep_cab_1001_f180.png)) |
-| D-06 | `cab_1007` · 90-90 | `diem_ngoai_hop` | Điểm 11 (`songmui`) rơi ra ngoài cạnh phải hộp mặt 78,3 px ([ảnh](../../ket-qua/issue/bai3_diep_cab_1007_f90.png)) |
-| D-07 | OMS `img=3` · `ann=15;18` | `trung_ghe` | `#18` ngồi giữa S4 (hông `640,4; 319,1`, dây `#19/#20` cũng ghi S4) nhưng gán nhầm `seat=S5` ([ảnh](../../ket-qua/issue/oms_diep_img3_ann15_18.png)) |
-| D-08 | OMS `img=9` · `ann=51` | `tre_ghe_lai` | Người lái ở S1 kích thước người lớn (`249,6×383,6`) nhưng bị gán `age=child`, `can_review=true` ([ảnh](../../ket-qua/issue/oms_diep_img9_ann51.png)) |
-| D-09 | OMS `img=12` · `ann=85` | `thieu_thuoc_tinh` | `#85` ở S2 để trống `belt` dù ảnh có đủ mặt nạ dây `#86` và `#87` ([ảnh](../../ket-qua/issue/oms_diep_img12_ann85.png)) |
-| D-10 | OMS `img=23` · `ann=160` | `pose_dao_lr` | Pose `#160` ở S2 bị đánh ngược 7 cặp L/R hiển thị (`2..15`), vai R(6) x=219,1 < vai L(7) x=391,1 ([ảnh](../../ket-qua/issue/oms_diep_img23_ann160.png)) |
+| I-024 | `cab_1002` · 30-60 | `dao_trai_phai` | Frame 45 đảo hẳn hai bên mắt và lông mày: `mean_x` mắt trái 703,1 > mắt phải 592,9 ([ảnh](../../ket-qua/issue/bai3_diep_cab_1002_f45.png)) |
+| I-025 | `cab_1005` · 200-209 | `trung_point_id` | Cả 10 frame đều lặp `point_id=20` hai lần trong `F1` và thiếu điểm `21` ([ảnh](../../ket-qua/issue/bai3_diep_cab_1005_f205.png)) |
+| I-026 | `cab_1006` · 20-80 | `thieu_skeleton` | Lông mày phải nhìn rõ trên ảnh nhưng vắng đủ 5 điểm 5–9 suốt 61 frame ([ảnh](../../ket-qua/issue/bai3_diep_cab_1006_f50.png)) |
+| I-027 | `cab_1006` · 220-230 | `occ_va_out` | Điểm 27 (`matphai`) đánh cả `occluded=1` lẫn `outside=1` dù mắt phải thấy rõ trong khung ([ảnh](../../ket-qua/issue/bai3_diep_cab_1006_f225.png)) |
+| I-028 | `cab_1001` · 180-180 | `nhay_diem` | 12 điểm `moingoai` nhảy lệch lên phải khỏi miệng 18,1% bề rộng mặt trong đúng 1 frame ([ảnh](../../ket-qua/issue/bai3_diep_cab_1001_f180.png)) |
+| I-029 | `cab_1007` · 90-90 | `diem_ngoai_hop` | Điểm 11 (`songmui`) rơi ra ngoài cạnh phải hộp mặt 78,3 px ([ảnh](../../ket-qua/issue/bai3_diep_cab_1007_f90.png)) |
+| I-012 | OMS `img=3` · `ann=15;18` | `trung_ghe` | `#18` ngồi giữa S4 (hông `640,4; 319,1`, dây `#19/#20` cũng ghi S4) nhưng gán nhầm `seat=S5` ([ảnh](../../ket-qua/issue/oms_diep_img3_ann15_18.png)) |
+| I-013 | OMS `img=9` · `ann=51` | `tre_ghe_lai` | Người lái ở S1 kích thước người lớn (`249,6×383,6`) nhưng bị gán `age=child`, `can_review=true` ([ảnh](../../ket-qua/issue/oms_diep_img9_ann51.png)) |
+| I-014 | OMS `img=12` · `ann=85` | `thieu_thuoc_tinh` | `#85` ở S2 để trống `belt` dù ảnh có đủ mặt nạ dây `#86` và `#87` ([ảnh](../../ket-qua/issue/oms_diep_img12_ann85.png)) |
+| I-015 | OMS `img=23` · `ann=160` | `pose_dao_lr` | Pose `#160` ở S2 bị đánh ngược 7 cặp L/R hiển thị (`2..15`), vai R(6) x=219,1 < vai L(7) x=391,1 ([ảnh](../../ket-qua/issue/oms_diep_img23_ann160.png)) |
 
 ### 3. Kiểm tay 3 ảnh OMS ngoài cờ (cho Ô 4 `group_report.md`)
 
