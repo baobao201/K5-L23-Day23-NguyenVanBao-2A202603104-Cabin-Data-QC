@@ -1,0 +1,11 @@
+phan,doi_tuong,vi_tri,quy_tac,muc,bai,chi_tiet
+dms,cab_9003,100-239,end_nho_hon_start,cao,DMS,dòng 5: end < start
+dms,cab_9004,48-53,su_kien_qua_ngan,cao,DMS,dòng 6: eyes_closed 6 frame
+dms,cab_9001,156-213,su_kien_vs_frame,cao,DMS,0/58 frame mouth=yawn trong yawn
+dms,cab_9001,56-113,frame_thieu_su_kien,cao,DMS,mouth=yawn: sự kiện yawn phủ 0/58 frame
+dms,cab_9002,80-123,frame_thieu_su_kien,cao,DMS,eye=closed: sự kiện eyes_closed phủ 0/44 frame
+dms,cab_9003,100-239,frame_thieu_su_kien,cao,DMS,gaze=phone: sự kiện phone phủ 0/140 frame
+dms,cab_9004,120-159,su_kien_vs_frame,cao,DMS,18 frame eye=open trong eyes_closed
+dms,cab_9004,142-159,ear_vs_nhan,cao,DMS × Bài 3,eye=open; matphai 142-159: EAR < 0.137; mattrai 142-159: EAR < 0.135
+dms,cab_9002,,lech_kich_ban,tb,Ô 1 × DMS,"DMS-03: kỳ vọng eyes_closed=2, đếm được {'eyes_closed': 1}"
+dms,cab_9003,,lech_kich_ban,tb,Ô 1 × DMS,"DMS-02: kỳ vọng phone=1, đếm được {}"

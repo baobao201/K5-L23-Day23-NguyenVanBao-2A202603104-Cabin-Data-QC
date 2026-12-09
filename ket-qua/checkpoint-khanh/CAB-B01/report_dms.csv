@@ -1,0 +1,17 @@
+phan,doi_tuong,vi_tri,quy_tac,muc,bai,chi_tiet
+dms,cab_1002,120-269,end_nho_hon_start,cao,DMS,dòng 4: end < start
+dms,cab_1005,141-146,su_kien_qua_ngan,cao,DMS,dòng 8: eyes_closed 6 frame
+dms,cab_1001,286-348,su_kien_vs_frame,cao,DMS,3/63 frame mouth=yawn trong yawn
+dms,cab_1001,226-288,frame_thieu_su_kien,cao,DMS,mouth=yawn: sự kiện yawn phủ 3/63 frame
+dms,cab_1002,120-269,frame_thieu_su_kien,cao,DMS,gaze=phone: sự kiện phone phủ 0/150 frame
+dms,cab_1003,230-277,frame_thieu_su_kien,cao,DMS,eye=closed: sự kiện eyes_closed phủ 0/48 frame
+dms,cab_1004,70-109,su_kien_vs_frame,cao,DMS,18 frame eye=open trong eyes_closed
+dms,cab_1004,300-304,gia_tri_khong_hop_le,cao,DMS,frames.csv: nhãn ngoài tập cho phép; frame 300: gaze=''
+dms,cab_1007,156-194,su_kien_vs_frame,cao,DMS,6 frame eye=open trong eyes_closed
+dms,cab_1007,156-185,chong_lan,cao,DMS,eyes_closed: hai khoảng 150-185 và 156-194 giao nhau
+dms,cab_1003,154-171,ear_vs_nhan,cao,DMS × Bài 3,eye=open; mattrai 154-171: EAR < 0.094
+dms,cab_1004,92-109,ear_vs_nhan,cao,DMS × Bài 3,eye=open; matphai 92-109: EAR < 0.136; mattrai 92-109: EAR < 0.134
+dms,cab_1002,,lech_kich_ban,tb,Ô 1 × DMS,"DMS-02: kỳ vọng phone=1, đếm được {}"
+dms,cab_1003,,lech_kich_ban,tb,Ô 1 × DMS,"DMS-03: kỳ vọng eyes_closed=2, đếm được {'eyes_closed': 1}"
+dms,cab_1007,,lech_kich_ban,tb,Ô 1 × DMS,"DMS-07: kỳ vọng eyes_closed=1, đếm được {'eyes_closed': 2}"
+dms,cab_1008,124-175,mar_vs_nhan,tb,DMS × Bài 3,MAR > 0.450 trong 52 frame có mouth khác yawn
